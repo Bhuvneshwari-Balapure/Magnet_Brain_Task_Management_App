@@ -1,0 +1,60 @@
+.task-display-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+  font-family: Arial, sans-serif;
+}
+
+.task-display-container h2 {
+  text-align: center;
+  color: #3c00a0;
+  margin-bottom: 20px;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.custom-table th,
+.custom-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.custom-table th {
+  background-color: #3c00a0;
+  color: #fff;
+}
+
+.custom-table tr:nth-child(even) {
+  background-color: #eaeaea;
+}
+
+.btn-action {
+  padding: 5px 10px;
+  margin: 2px;
+  background-color: #3c00a0;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-action:hover {
+  background-color: #240070;
+}
+
+.red-row {
+  background-color: #e85461;
+}
+
+.blue-row {
+  background-color: #77b1ef;
+}

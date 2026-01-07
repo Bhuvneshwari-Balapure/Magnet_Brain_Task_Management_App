@@ -1,0 +1,59 @@
+.displayUser-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+  font-family: Arial, sans-serif;
+}
+
+.displayUser-container h2 {
+  text-align: center;
+  color: #3c00a0;
+  margin-bottom: 20px;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.btn-assign {
+  padding: 6px 12px;
+  background-color: #3c00a0;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-assign:hover {
+  background-color: #240070;
+}
+
+.pagination {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  margin: 0 5px;
+  border: 1px solid #3c00a0;
+  background-color: #fff;
+  color: #3c00a0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  margin: 0 10px;
+}

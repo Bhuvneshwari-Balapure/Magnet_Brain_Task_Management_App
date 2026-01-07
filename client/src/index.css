@@ -1,0 +1,310 @@
+.login-container {
+  width: 350px;
+  margin: 50px auto;
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #270165;
+}
+
+.input-field {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-field label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.input-field input,
+.input-field select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #6ddaef;
+  border-radius: 5px;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 10px;
+  background-color: #26035e;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-login:hover {
+  background-color: #160145;
+}
+
+/* AdminHome.css */
+
+/* container for navigation + content */
+.admin-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  color: "white";
+}
+
+/* navigation section */
+.admin-nav {
+  color: white;
+  width: 20%;
+  background-color: #013761;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.admin-nav h4 {
+  margin-bottom: 40px;
+  color: white;
+}
+
+/* links in navigation */
+.nav-link {
+  display: block;
+  margin: 50px 0;
+  text-decoration: none;
+  color: #000;
+  padding: 5px;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #2986f8;
+  color: #fff;
+  padding: 10px;
+}
+
+/* content section */
+.admin-content {
+  width: 80%;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* Registration.css */
+
+.registration-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.911);
+}
+
+.registration-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.registration-container .form-label {
+  font-weight: bold;
+}
+
+.registration-container .form-control {
+  border-radius: 5px;
+}
+
+.registration-container .btn {
+  width: 100%;
+  border-radius: 5px;
+}
+/* .sideNav {
+  border: 1px solid black;
+  height: 100%;
+  width: 30%;
+  background-color: rgb(194, 5, 194);
+} */
+.admin {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+.adminBottom {
+  width: 100%;
+}
+.rightSide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.displayUser-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+  font-family: Arial, sans-serif;
+}
+
+.displayUser-container h2 {
+  text-align: center;
+  color: #320180;
+  margin-bottom: 20px;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.custom-table th,
+.custom-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.custom-table th {
+  background-color: #2e0473;
+  color: #fff;
+}
+
+.custom-table tr:nth-child(even) {
+  background-color: #eaeaea;
+}
+
+.btn-assign {
+  padding: 6px 12px;
+  background-color: #2b016e;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-assign:hover {
+  background-color: #240070;
+}
+
+/* ----Create User------ */
+.custom-card {
+  background: linear-gradient(135deg, #dde3eb, #e0e7f4);
+  border-radius: 20px;
+  border: none;
+}
+.createUserForm {
+  max-width: 100%;
+  margin: 20px 30px;
+}
+.createUserForm .form-label {
+  font-weight: bold;
+  color: #04193c;
+}
+.createUserForm button {
+  background-color: #007bff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease-in-out;
+}
+.createUserForm button:hover {
+  background-color: #0056b3;
+}
+
+/* --user Display */
+
+.custom-table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.custom-table thead {
+  background-color: #0a6fdc;
+  color: white;
+}
+.custom-table tbody tr {
+  transition: transform 0.2s;
+}
+.custom-table tbody tr:hover {
+  transform: scale(1.02);
+  background-color: #e9f5ff;
+}
+
+/* task display table  */
+.custom-table {
+  font-size: 0.9rem;
+}
+
+.createUser-container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 25px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.createUser-container h2 {
+  text-align: center;
+  color: #3c00a0;
+  margin-bottom: 20px;
+}
+
+.createUser-form .form-group {
+  margin-bottom: 15px;
+}
+
+.createUser-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.createUser-form input,
+.createUser-form select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 10px;
+  background-color: #3c00a0;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-submit:hover {
+  background-color: #6834d8;
+}
+
+@media (max-width: 567px) {
+  .custom-table {
+    font-size: 0.8rem;
+  }
+  .custom-table {
+    padding: 1rem;
+  }
+}
